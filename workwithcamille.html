@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Work with Camille Mendoza | Craft &amp; Being</title>
-  <meta name="description" content="Partner with Camille Mendoza, founder of Craft &amp; Being and writer of The Creator’s Pursuit, on Substack sponsorships and original brand content.">
+  <meta name="description" content="Partner with Camille Mendoza on Substack features, ongoing collaborations, and creator-made photo and video about creative work, family life, faith, and rest.">
   <meta name="theme-color" content="#201818">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Work with Camille Mendoza | Craft &amp; Being">
-  <meta property="og:description" content="Substack partnerships and original photo and video for brands that belong in everyday life.">
+  <meta property="og:description" content="Substack features, original photo and video, and ongoing collaborations for brands I use and believe in.">
   <meta property="og:url" content="https://www.craftandbeing.com/workwithcamille">
   <meta property="og:image" content="https://www.craftandbeing.com/assets/site-icon.png">
   <link rel="canonical" href="https://www.craftandbeing.com/workwithcamille">
@@ -79,7 +79,6 @@
     .work-grid a { display: grid; align-content: start; gap: .85rem; text-decoration: none; }
     .work-grid a:hover h3 { text-decoration: underline; text-underline-offset: .18em; }
     .work-grid img { width: 100%; aspect-ratio: 4/3; object-fit: cover; background: var(--linen); }
-    .work-grid .eyebrow { color: #514742; }
     .contact { padding-block: clamp(3rem, 7vw, 5.75rem); }
     .contact .wrap { display: grid; gap: 1.2rem; justify-items: start; }
     .contact p { max-width: 55ch; }
@@ -99,6 +98,38 @@
       .masthead img { width: 6.7rem; }
       .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
+    .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .85rem 1.5rem; }
+    .audience .section-heading { margin-bottom: 1.6rem; }
+    .audience .section-heading h2 { margin: 0; }
+    .audience .section-heading p { max-width: 64ch; }
+    .work { padding-bottom: var(--space); }
+    .work-grid article { min-width: 0; border: 1px solid var(--rule); display: flex; flex-direction: column; }
+    .work-grid article > a { height: 100%; gap: 0; grid-template-rows: auto 1fr; }
+    .work-grid a:hover .sample-link { text-decoration-thickness: 2px; }
+    .work-grid a:hover h3 { text-decoration: none; }
+    .sample-image { aspect-ratio: 4/3; background: var(--linen); overflow: hidden; }
+    .sample-image img { height: 100%; }
+    .sample-image.brick img { object-position: center 56%; }
+    .sample-cover { background: var(--olive); color: var(--paper); display: grid; align-content: center; justify-items: center; gap: .7rem; padding: 1.25rem; text-align: center; }
+    .play-mark { display: grid; place-items: center; border: 1px solid currentColor; border-radius: 50%; width: 3.1rem; height: 3.1rem; }
+    .play-mark::before { content: ""; margin-left: .2rem; border-block: .43rem solid transparent; border-left: .65rem solid currentColor; }
+    .sample-body { padding: clamp(1.15rem, 2.2vw, 1.65rem); display: flex; flex-direction: column; align-items: start; gap: .8rem; }
+    .sample-body p { font-size: 1.12rem; }
+    .sample-body .sample-meta { color: #514742; font: 500 .875rem/1.4 var(--sans); }
+    .sample-link { margin-top: auto; padding-top: .35rem; text-decoration: underline; }
+    .fit { background: var(--linen); padding-block: var(--space); }
+    .fit-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.65rem 3rem; }
+    .fit-grid article { border-top: 1px solid var(--rule); padding-top: 1.15rem; }
+    .fit-grid h3 { margin-bottom: .45rem; }
+    .offers { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .offers article { padding: clamp(1.3rem, 2.5vw, 2rem); }
+    @media (max-width: 52rem) {
+      .offers { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 44rem) {
+      .fit-grid { grid-template-columns: 1fr; gap: 1.35rem; }
+      .sample-image { aspect-ratio: 16/9; }
+    }
   </style>
 </head>
 <body>
@@ -107,6 +138,7 @@
     <div class="wrap">
       <a href="/" aria-label="Craft &amp; Being home"><img src="/assets/logo-cream.png" alt="" width="134"></a>
       <nav class="small" aria-label="On this page">
+        <a href="#selected-work">Selected work</a>
         <a href="#partnerships">Partnerships</a>
         <a href="#inquire">Inquire</a>
       </nav>
@@ -119,8 +151,11 @@
         <div class="hero-copy">
           <p class="eyebrow">Brand partnerships</p>
           <h1 id="page-title">Work with <em>Camille</em></h1>
-          <p class="intro">I’m Camille Mendoza, founder of Craft &amp; Being and writer of <i>The Creator’s Pursuit</i>. I write about creativity, faith, and meaningful work, and I partner with brands I’d recommend to a friend.</p>
-          <a class="button small" href="#inquire">Let’s work together</a>
+          <p class="intro">I’m Camille Mendoza, a mother, writer, and content strategist. I show how the things I use fit into creative work and family life, through personal essays, practical recommendations, and original photo and video.</p>
+          <div class="hero-actions">
+            <a class="button small" href="#inquire">Pitch a partnership</a>
+            <a class="small" href="#selected-work">See selected work</a>
+          </div>
         </div>
         <figure class="portrait">
           <img src="https://substack-post-media.s3.amazonaws.com/public/images/5f1f0cc9-a705-4da4-a723-b733598f26dd_638x638.jpeg" alt="Camille Mendoza" width="638" height="638" fetchpriority="high">
@@ -130,7 +165,10 @@
 
     <section class="audience" aria-labelledby="audience-title">
       <div class="wrap">
-        <h2 id="audience-title">My audience</h2>
+        <div class="section-heading">
+          <h2 id="audience-title">Who I write for</h2>
+          <p><i>The Creator’s Pursuit</i> is for people making room for creativity, faith, and meaningful work while raising families or building something of their own. On Substack, I can explain where a product fits into a routine, how I use it, and who might find it helpful.</p>
+        </div>
         <dl class="metrics">
           <div>
             <dt class="small"><a href="https://camillemendoza.substack.com/">The Creator’s Pursuit</a><br>Substack subscribers</dt>
@@ -149,19 +187,100 @@
       </div>
     </section>
 
+    <section id="selected-work" class="work wrap" aria-labelledby="work-title">
+      <div class="section-heading">
+        <h2 id="work-title">See the work</h2>
+        <p>A product woven into a personal essay, a packing reel people can shop, and a piece that shows what resonates with my readers.</p>
+      </div>
+      <div class="work-grid">
+        <article>
+          <a href="https://camillemendoza.substack.com/p/the-low-consumption-content-creation">
+            <div class="sample-image brick">
+              <img src="https://substack-post-media.s3.amazonaws.com/public/images/27eda4a8-ebc1-4896-a39b-ebaeeccf7dd9_2080x3120.jpeg" alt="" width="2080" height="3120" loading="lazy">
+            </div>
+            <div class="sample-body">
+              <p class="sample-meta">Substack · Product feature with reader offer</p>
+              <h3>How Brick fits into my creative routine</h3>
+              <p>I wrote about how I use Brick to spend less time on my phone and make more room to create. Brick supplied a reader discount after I’d been using the device.</p>
+              <span class="sample-link small">Read the Brick feature</span>
+            </div>
+          </a>
+        </article>
+        <article>
+          <a href="https://www.instagram.com/camillermendz/reel/DgAbBb5h7Mi/">
+            <div class="sample-image sample-cover" aria-hidden="true">
+              <span class="play-mark"></span>
+              <span class="small">Instagram Reel</span>
+            </div>
+            <div class="sample-body">
+              <p class="sample-meta">Instagram + ShopMy · Shoppable short-form</p>
+              <h3>What I pack when I fly solo with a baby</h3>
+              <p>A packing walkthrough built around one real constraint: keeping my hands free. Viewers can find the specific items through my ShopMy links.</p>
+              <span class="sample-link small">Watch the reel on Instagram</span>
+            </div>
+          </a>
+        </article>
+        <article>
+          <a href="https://camillemendoza.substack.com/p/the-gentle-art-of-being-seen-reframing">
+            <div class="sample-image">
+              <img src="/assets/tezza-2236.jpg" alt="" width="400" height="300" loading="lazy">
+            </div>
+            <div class="sample-body">
+              <p class="sample-meta">Substack · Independent editorial</p>
+              <h3>The Gentle Art of Being Seen</h3>
+              <p>A personal essay on visibility for creatives who want to share their work without feeling like they have to perform online.</p>
+              <p class="sample-meta">6.3K+ public likes · December 2026 snapshot</p>
+              <span class="sample-link small">Read the essay</span>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="fit" aria-labelledby="fit-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="fit-title">What I’d love to share</h2>
+          <p>I look for products and experiences I can get to know and keep using. These are the kinds of stories I’d be glad to write, film, or share with my audience.</p>
+        </div>
+        <div class="fit-grid">
+          <article>
+            <h3>Motherhood, family &amp; travel</h3>
+            <p>Baby carriers, family travel gear, children’s books, and hard-wearing kids’ clothes. Think a packing edit or a follow-up on what we still use months later.</p>
+          </article>
+          <article>
+            <h3>Home, personal style &amp; everyday rituals</h3>
+            <p>Clothes I reach for again, bags that work for real days, and well-made pieces for home. Think an edit for a season of life or a story about the maker behind an everyday object.</p>
+          </article>
+          <article>
+            <h3>Creative work &amp; intentional tech</h3>
+            <p>Notebooks, art supplies, and digital tools that help people make things or protect their attention. Think a first-person workflow or a longer account of what changed after trying the tool.</p>
+          </article>
+          <article>
+            <h3>Books, faith &amp; rest</h3>
+            <p>Books, journals, resources for prayer, and experiences that make space for reflection. Think a reading list with context or a letter about a practice I’ve made my own.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section id="partnerships" class="partnerships wrap" aria-labelledby="partnership-title">
       <div class="section-heading">
         <h2 id="partnership-title">Ways to partner</h2>
-        <p>I’m drawn to ongoing collaborations with brands I can live with and get to know over time, especially around creative practice, home and family life, and the rhythms that make good work sustainable.</p>
+        <p>I’m especially interested in working together over time. A first feature can introduce the product, and a later story can show what I kept using and why.</p>
       </div>
       <div class="offers">
         <article>
-          <h3>Substack sponsorships</h3>
-          <p>Newsletter sponsorships and longer editorial collaborations for brands with a natural place in <i>The Creator’s Pursuit</i>. We can start with one letter or plan a series around a shared theme.</p>
+          <h3>Substack sponsorships &amp; features</h3>
+          <p>A sponsored placement in <i>The Creator’s Pursuit</i>, a dedicated first-person feature, or a series of letters. We can include a reader offer where it fits the story.</p>
         </article>
         <article>
-          <h3>Original photo &amp; video</h3>
-          <p>Creator-made content (UGC) that shows your product in everyday use. We can plan short-form video, still photography, or both for your brand’s own channels.</p>
+          <h3>Short-form &amp; shoppable stories</h3>
+          <p>An Instagram Reel or carousel built around a real use case, with a curated <a href="https://shopmy.us/shop/camillermendz">ShopMy</a> edit when relevant. A natural fit for walkthroughs, packing edits, and seasonal favourites.</p>
+        </article>
+        <article>
+          <h3>Creator-made photo &amp; video</h3>
+          <p>Original stills or short-form video for your own channels. We can shape the concept around a routine, demonstration, or story and agree on deliverables and usage together.</p>
         </article>
       </div>
     </section>
@@ -179,31 +298,11 @@
       </div>
     </section>
 
-    <section class="work wrap" aria-labelledby="work-title">
-      <div class="section-heading">
-        <h2 id="work-title">Selected writing</h2>
-      </div>
-      <div class="work-grid">
-        <a href="https://camillemendoza.substack.com/p/create-meaning-first-then-create">
-          <img src="/assets/tezza-0464.jpg" alt="" width="400" height="300" loading="lazy">
-          <h3>Create Meaning First, Then Create Content</h3>
-        </a>
-        <a href="https://camillemendoza.substack.com/p/the-gentle-art-of-being-seen-reframing">
-          <img src="/assets/tezza-2236.jpg" alt="" width="400" height="300" loading="lazy">
-          <h3>The Gentle Art of Being Seen</h3>
-        </a>
-        <a href="https://camillemendoza.substack.com/p/protecting-your-creativity-when-everything">
-          <img src="/assets/tezza-5128.jpg" alt="" width="400" height="300" loading="lazy">
-          <h3>Protecting Your Creativity When “Everything Is Content”</h3>
-        </a>
-      </div>
-    </section>
-
     <section id="inquire" class="contact" aria-labelledby="contact-title">
       <div class="wrap">
-        <h2 id="contact-title">Tell me what you have in mind.</h2>
-        <p>Share a little about your brand, what you’d like to make together, your timing, and your budget range.</p>
-        <a class="button small" href="mailto:hello@craftandbeing.com?subject=Brand%20partnership%20inquiry">Email Camille</a>
+        <h2 id="contact-title">Have a story we could tell together?</h2>
+        <p>Tell me what you make, why you think it would fit my readers, and which format you’re considering. If you have a timeline or budget range, send that along too.</p>
+        <a class="button small" href="mailto:hello@craftandbeing.com?subject=Brand%20partnership%20inquiry">Pitch a partnership</a>
         <p class="small">For strategy, design, or ongoing marketing support, <a href="/services/">explore studio services</a>.</p>
       </div>
     </section>
